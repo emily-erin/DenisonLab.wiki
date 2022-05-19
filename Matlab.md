@@ -14,7 +14,7 @@ https://www.mathworks.com/academia/tah-portal/university-of-chicago-719588.html
   * It is recommended you complete the MATLAB Basics I, MATLAB Basics II modules    
     
 * [Alex Mather's Youtube Channel](https://www.youtube.com/channel/UChxUYP5wfZrMXFworajaVEQ) has a lot of really great resources for absolute beginners, who also need help with syntax and what each programming word means(i.e. what is a script, command, etc).    
-  * [This](https://github.com/ycleong/MotivationCognitionLab/blob/d4a570d47c50e602b5014b4c58231ec30d3d7b39/Tutorials/psychtoolbox/Mather_PTBConcept.mp4)  is Alex Mather's explanation of basic knowledge in Matlab and Psychtoolbox concepts.    
+  * [This](https://github.com/emily-erin/DenisonLab/blob/3e57ee98ea5ddc72121d4b026fab37be79ea1a00/Tutorials/Mather_PTBConcept.mp4)  is Alex Mather's explanation of basic knowledge in Matlab and Psychtoolbox concepts.    
   * [This](https://github.com/ycleong/MotivationCognitionLab/blob/d4a570d47c50e602b5014b4c58231ec30d3d7b39/Tutorials/psychtoolbox/Mather_PracticeCodes.mp4) is Alex Mather's screen while he writes some basic codes in PsychtoolBox.    
   * [This](https://github.com/ycleong/MotivationCognitionLab/blob/18fbfa0e9624cf3196961cb6ab32208095c455a7/Tutorials/psychtoolbox/Mather_Tutorial2.mp4.zip) is Alex Mather's screen while he writes more intricate codes that are specialized for psychology (specifically cognition) experiments.    
     
