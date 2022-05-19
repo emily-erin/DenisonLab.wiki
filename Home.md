@@ -5,7 +5,6 @@ All lab members should think of the wiki as a shared resource to which everyone 
 - [**Editing the wiki**](wiki_edit) 
 - [**Current Lab Members**](lab-roster) 
 - [**Getting Started**](getting_started)  
-- [**Conferences**](Conferences)
 - [**IRB**](IRB)
 
 ## Methods (Background and Tutorials)
