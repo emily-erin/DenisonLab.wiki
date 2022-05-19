@@ -1,4 +1,4 @@
-Welcome to the wiki for the Denison Lab (PI: [Rachel Denison](https://sites.bu.edu/denisonlab/people/)). The purpose of this wiki is to help new lab members get started administratively (e.g., onboarding, listservs, IRBS), and provide a one-stop resource to acquire the technical expertise necessary for their work.
+Welcome to the wiki for the Denison Lab (PI: [Rachel Denison](http://www.racheldenison.com/)). The purpose of this wiki is to help new lab members get started administratively (e.g., onboarding, listservs, IRBS), and provide a one-stop resource to acquire the technical expertise necessary for their work.
 
 All lab members should think of the wiki as a shared resource to which everyone can —and should— contribute. A good rule of thumb is that if you need to figure out how to do something, someone else in the lab may someday need to do the same thing. Whenever possible please document what you figure out on the wiki, including updating old sections which may no longer be relevant. Please encourage each other (and those working with you) to do the same.
 
