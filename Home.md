@@ -5,7 +5,7 @@ All lab members should think of the wiki as a shared resource to which everyone 
 - [**Editing the wiki**](wiki_edit) 
 - [**Current Lab Members**](lab-roster) 
 - [**Getting Started**](getting_started)  
-- [**IRB**](IRB)
+- [**IRB**](IRB) *this needs to be added*
 
 ## Methods (Background and Tutorials)
 Key methodological approaches used in the lab include behavioral experiments, computational modeling, fMRI, pupillometry/eye-tracking, naturalistic paradigms and network analyses. The goal of the wiki is to eventually have fully developed entries for each of these methods so that lab members have a one-stop resource to turn to. 
